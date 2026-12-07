@@ -78,7 +78,13 @@ local function play_resume()
         suppress_pause = false
         return
     end
-    if not obs.obs_frontend_recording_paused() then return end
+    if not obs.obs_frontend_recording_paused() then
+        -- OBS puede ignorar la pausa dentro del evento de reanudación.
+        if resume_attempts == 1 then
+            obs.obs_frontend_recording_pause(true)
+        end
+        return
+    end
     obs.timer_remove(play_resume)
     beep("Reanudación")
     -- Dejar un margen para el audio pendiente antes de continuar grabando.

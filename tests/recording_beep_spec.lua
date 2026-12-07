@@ -127,4 +127,17 @@ callback(14)
 assert(paused)
 script_unload()
 assert(next(timers) == nil, "Descargar durante reanudación debe cancelar el trabajo pendiente")
+script_load(settings)
+active, paused, ignore_pause = true, false, true
+callback(14)
+assert(not paused, "OBS puede ignorar la pausa inmediata durante el evento")
+ignore_pause = false
+tick()
+assert(paused, "Debe confirmar la pausa en el siguiente ciclo de OBS")
+count = #calls
+tick()
+assert(#calls == count + 1 and calls[#calls].paused)
+tick()
+assert(not paused and #calls == count + 1, "Debe continuar con un único aviso de reanudación")
+script_unload()
 print("OK: ciclo de grabación, configuración, límites, fallos y recarga")
