@@ -1,11 +1,21 @@
-# OBS Recording Beep
+<h1 align="center">OBS Recording Beep</h1>
 
-**Escuchá cuándo empieza, se pausa, se reanuda y termina tu grabación en OBS Studio para Windows.**
+<p align="center"><strong>Escuchá cuándo empieza, se pausa, se reanuda y termina tu grabación en OBS Studio para Windows.</strong></p>
 
-[![Repositorio](https://img.shields.io/badge/GitHub-GermanBartoli-181717?logo=github)](https://github.com/GermanBartoli/obs-recording-beep)
-[![Verificaciones](https://github.com/GermanBartoli/obs-recording-beep/actions/workflows/tests.yml/badge.svg)](https://github.com/GermanBartoli/obs-recording-beep/actions/workflows/tests.yml)
+<p align="center">
+  <a href="https://github.com/GermanBartoli/obs-recording-beep/releases"><img src="https://img.shields.io/github/v/release/GermanBartoli/obs-recording-beep?label=versión&amp;style=flat-square&amp;color=4d6080" alt="Última versión publicada" /></a>
+  <img src="https://img.shields.io/badge/Proyecto-OBS%20Studio-4d6080?style=flat-square" alt="Proyecto · OBS Studio" />
+  <img src="https://img.shields.io/badge/Funci%C3%B3n-Windows-4d6080?style=flat-square" alt="Función · Windows" />
+  <img src="https://img.shields.io/badge/Funci%C3%B3n-Avisos%20sonoros-4d6080?style=flat-square" alt="Función · Avisos sonoros" />
+  <a href="https://github.com/GermanBartoli/obs-recording-beep"><img src="https://img.shields.io/badge/GitHub-GermanBartoli-181717?logo=github" alt="Repositorio" /></a>
+  <a href="https://github.com/GermanBartoli/obs-recording-beep/actions/workflows/tests.yml"><img src="https://github.com/GermanBartoli/obs-recording-beep/actions/workflows/tests.yml/badge.svg" alt="Verificaciones" /></a>
+</p>
 
-[Empezar](#primeros-pasos) · [Mapa del repositorio](#mapa-del-repositorio) · [Autoría](#autoría-de-esta-documentación)
+<p align="center">
+  <a href="#primeros-pasos">Empezar</a> ·
+  <a href="#mapa-del-repositorio">Mapa del repositorio</a> ·
+  <a href="#autoría-de-esta-documentación">Autoría</a>
+</p>
 
 ![Vista del proyecto: OBS Recording Beep](docs/images/configuracion-obs.png)
 
