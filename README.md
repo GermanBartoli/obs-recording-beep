@@ -4,6 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/GermanBartoli/obs-recording-beep/releases"><img src="https://img.shields.io/github/v/release/GermanBartoli/obs-recording-beep?label=versi%C3%B3n&amp;style=flat-square&amp;color=4d6080" alt="Última versión publicada" /></a>
+  <img src="https://img.shields.io/badge/Tecnolog%C3%ADa-Lua%20%2B%20OBS%20Studio-4d6080?style=flat-square" alt="Tecnología · Lua + OBS Studio" />
   <img src="https://img.shields.io/badge/Proyecto-OBS%20Studio-4d6080?style=flat-square" alt="Proyecto · OBS Studio" />
   <img src="https://img.shields.io/badge/Funci%C3%B3n-Windows-4d6080?style=flat-square" alt="Función · Windows" />
   <img src="https://img.shields.io/badge/Funci%C3%B3n-Avisos%20sonoros-4d6080?style=flat-square" alt="Función · Avisos sonoros" />
